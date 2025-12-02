@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Space Shooter - Neon Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Space Background -->
+    <canvas id="spaceBackground"></canvas>
+
+    <div class="game-container">
+        <!-- Game Info Panel -->
+        <div class="info-panel">
+            <div class="score-container">
+                <div class="score-label">SCORE</div>
+                <div id="score" class="score-value">0</div>
+            </div>
+            <div class="score-container">
+                <div class="score-label">HIGH SCORE</div>
+                <div id="highScore" class="score-value">0</div>
+            </div>
+            <!-- Sound Toggle Button -->
+            <button id="soundToggle" class="sound-toggle" aria-label="Toggle Sound">
+                <span class="sound-icon">🔊</span>
+            </button>
+        </div>
+
+        <!-- Main Canvas -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Game Over Screen -->
+        <div id="gameOver" class="game-over hidden">
+            <h1 class="game-over-title">GAME OVER</h1>
+            <p class="final-score">Final Score: <span id="finalScore">0</span></p>
+            <div class="button-group">
+                <button id="restartBtn" class="restart-btn">RESTART</button>
+                <button id="exitBtn" class="exit-btn">EXIT GAME</button>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="startScreen" class="start-screen">
+            <h1 class="title">SPACE SHOOTER</h1>
+            <div class="instructions">
+                <p>🎮 <strong>Desktop:</strong> Arrow Keys to Move, Space to Shoot</p>
+                <p>📱 <strong>Mobile:</strong> Touch & Drag to Move, Auto-Shoot</p>
+            </div>
+            <button id="startBtn" class="start-btn">START GAME</button>
+        </div>
+
+        <!-- Mobile Controls -->
+        <div id="mobileControls" class="mobile-controls hidden">
+            <div class="control-hint">Touch & Drag to Move</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
